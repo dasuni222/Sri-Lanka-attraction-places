@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Cylon Attraction Places - Sri Lanka Travel Guide",
-  description: "Cylon Attraction Places showcases Sri Lanka's top attractions, travel highlights, and destination inspiration.",
+  title: "Sri Lanka Attraction Places - Destination Showcase",
+  description:
+    "A visual showcase of Sri Lanka's temples, beaches, highlands, and wildlife destinations with photos and short overviews.",
 };
 
 export default function RootLayout({
