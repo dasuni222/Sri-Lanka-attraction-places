@@ -19,9 +19,12 @@ export default function Home() {
           <div className="relative mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
             <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
               <div className="max-w-2xl">
-                <p className="mb-4 inline-flex rounded-full bg-cyan-500/15 px-4 py-1 text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200">
+                <a
+                  href="#places"
+                  className="mb-4 inline-flex rounded-full bg-cyan-500/15 px-4 py-1 text-sm font-semibold uppercase tracking-[0.24em] text-cyan-200 hover:bg-cyan-500/25 transition cursor-pointer"
+                >
                   Showcase gallery
-                </p>
+                </a>
                 <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl lg:text-6xl">
                   Sri Lanka’s most beautiful places, in one place.
                 </h1>
